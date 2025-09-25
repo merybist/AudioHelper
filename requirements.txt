@@ -1,0 +1,5 @@
+aiogram
+pytubefix
+python-dotenv
+ffmpeg-python
+moviepy==1.0.3
